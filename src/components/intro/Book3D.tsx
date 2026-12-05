@@ -130,18 +130,20 @@ export function Book3D({ progress, size, preview, ajar, tabs = [], onTab, sideRi
       >
         <div className="ink-line rough absolute inset-0" />
       </div>
-      {/* 리본 책갈피 */}
-      <div
-        className="pencil-fill rough absolute"
-        style={{
-          left: W * 0.62,
-          top: H - 8,
-          width: Math.max(8, W * 0.035),
-          height: H * 0.17,
-          transform: `translateZ(${-D * 0.45}px)`,
-          clipPath: 'polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%)',
-        }}
-      />
+      {/* 리본 책갈피 (아래로 늘어진 것 — 옆 리본을 쓰면 생략) */}
+      {!sideRibbon && (
+        <div
+          className="pencil-fill rough absolute"
+          style={{
+            left: W * 0.62,
+            top: H - 8,
+            width: Math.max(8, W * 0.035),
+            height: H * 0.17,
+            transform: `translateZ(${-D * 0.45}px)`,
+            clipPath: 'polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%)',
+          }}
+        />
+      )}
 
       {/* 옆으로 짧게 나온 리본 책갈피: 읽던 자리 */}
       {ribbonY !== null && (

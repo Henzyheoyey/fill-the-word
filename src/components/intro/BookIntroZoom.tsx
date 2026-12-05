@@ -48,19 +48,19 @@ interface StageSize extends BookSize {
 
 /** 좁은 화면 아래쪽 '스크롤하면 펼쳐집니다' 자리 */
 const CUE_SPACE = 64
-/** 책 아래로 늘어진 리본까지 친 높이 배수 */
-const RIBBON_TAIL = 1.15
+/** 책 높이 + 아래 그림자 여유 (배수) */
+const RIBBON_TAIL = 1.05
 
 /** textBottom: 좁은 화면에서 책 위에 놓인 글 덩어리의 아래 끝 (px) */
 function computeSize(textBottom = 0): StageSize {
   const vw = window.innerWidth
   const vh = window.innerHeight
   const stacked = vw < 860
-  // 넓은 화면: 책 높이 = 화면의 75% (위아래 모두 화면 안)
+  // 넓은 화면: 책 높이 = 화면의 80% (위아래 모두 화면 안)
   // 좁은 화면: 글 아래 남은 자리를 책이 꽉 채움 (아래엔 스크롤 안내 자리)
   const room = vh - textBottom - 20 - CUE_SPACE
   const W = Math.round(
-    stacked ? Math.max(Math.min(vw * 0.84, 380, room / (1.4 * RIBBON_TAIL)), 180) : Math.min(vw * 0.36, (vh * 0.75) / 1.4, 620),
+    stacked ? Math.max(Math.min(vw * 0.84, 380, room / (1.4 * RIBBON_TAIL)), 180) : Math.min(vw * 0.36, (vh * 0.8) / 1.4, 620),
   )
   const H = Math.round(W * 1.4)
   const D = Math.round(W * 0.13)
