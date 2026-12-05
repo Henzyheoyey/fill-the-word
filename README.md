@@ -63,6 +63,16 @@ scripts/           build-content.mjs → src/content 생성
 src/content/       catalog.json(페이지 목록·난이도), bible/{book}/{chapter}/{en,ko}.json(지연 로딩), lexicon, ui
 ```
 
+## 사이트 (GitHub Pages)
+
+**https://henzyheoyey.github.io/fill-the-word/**
+
+```bash
+npm run deploy   # 빌드 → gh-pages 브랜치로 올림 (1~2분 뒤 반영)
+```
+
+빌드는 상대 경로(`base: './'`)라 하위 주소에서도 동작합니다.
+
 ## claude.ai 링크(아티팩트)로 올리기
 
 ```bash

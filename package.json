@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "build:artifact": "tsc -b && vite build --mode artifact",
+    "deploy": "sh scripts/deploy-pages.sh",
     "preview": "vite preview",
     "typecheck": "tsc -b",
     "content": "node scripts/build-content.mjs"
