@@ -1,0 +1,331 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+  --font-scripture: "EB Garamond", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-ko: "Gowun Batang", "Noto Serif KR", "AppleMyungjo", "Batang", serif;
+  /* 스케치 위 메모 같은 손글씨 */
+  --font-pen: "Nanum Pen Script", "Gaegu", cursive;
+
+  --color-paper: #f4ecdb;
+  --color-paper-deep: #ebdfc6;
+  --color-paper-edge: #dccaa5;
+  --color-ink: #2b211b;
+  --color-ink-soft: #5d4f43;
+  --color-ink-faint: #9a8874;
+  /* 사용자가 채운 단어: 본문 잉크와 같은 계열, 채도·명도만 살짝 다른 톤 */
+  --color-rubric: #74432a;
+  --color-gold: #b08636;
+  --color-gold-soft: #d9c08a;
+  --color-leather: #3b1a15;
+  --color-desk: #1b120c;
+  --color-wrong: #a84b3c;
+  /* 드로잉 인트로의 유일한 색: 빨간 색연필 */
+  --color-pencil: #b4432e;
+  /* 갈색 배경 위 강조색 */
+  --color-ember: #e09a72;
+}
+
+:root {
+  --noise-light: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42 0 0 0 0 .31 0 0 0 0 .18 0 0 0 .10 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --noise-dark: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .38 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-desk);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+
+/* ───────── 질감 ───────── */
+
+.paper-bg {
+  background-color: var(--color-paper);
+  background-image:
+    radial-gradient(120% 70% at 50% 0%, rgba(255, 251, 240, 0.85), transparent 60%),
+    radial-gradient(90% 60% at 50% 115%, rgba(150, 110, 60, 0.16), transparent 70%),
+    var(--noise-light);
+}
+
+.desk-bg {
+  background-color: var(--color-desk);
+  background-image:
+    radial-gradient(70% 55% at 50% 38%, rgba(196, 140, 78, 0.32), transparent 70%),
+    radial-gradient(130% 90% at 50% 40%, #3c2a1d 0%, #1d130c 60%, #0f0905 100%),
+    var(--noise-dark);
+  background-blend-mode: screen, normal, overlay;
+}
+
+.leather {
+  background-color: var(--color-leather);
+  background-image:
+    radial-gradient(80% 60% at 30% 18%, rgba(255, 215, 180, 0.12), transparent 60%),
+    radial-gradient(90% 70% at 80% 100%, rgba(0, 0, 0, 0.45), transparent 60%),
+    var(--noise-dark);
+}
+
+.thumb-tab {
+  background-color: #4a1f18;
+  background-image:
+    linear-gradient(180deg, rgba(255, 220, 180, 0.16), transparent 45%, rgba(0, 0, 0, 0.3)),
+    var(--noise-dark);
+  box-shadow:
+    inset 0 0 0 1px rgba(230, 196, 130, 0.22),
+    2px 2px 6px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+.thumb-tab:hover,
+.thumb-tab:focus-visible,
+.thumb-tab[data-active] {
+  background-color: #6a2a20;
+  box-shadow:
+    inset 0 0 0 1px rgba(240, 210, 150, 0.55),
+    3px 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+.endpaper {
+  background-color: #6d2a22;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255, 220, 160, 0.10) 0 2px, transparent 3px),
+    radial-gradient(circle at 70% 60%, rgba(255, 220, 160, 0.08) 0 2px, transparent 3px),
+    var(--noise-dark);
+  background-size: 18px 18px, 23px 23px, auto;
+}
+
+.gilded-edge-x {
+  background:
+    repeating-linear-gradient(90deg, rgba(120, 82, 30, 0.35) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, #f3dc9b, #c4953f 40%, #e9cd86 60%, #a87a2f);
+}
+
+.gilded-edge-y {
+  background:
+    repeating-linear-gradient(180deg, rgba(120, 82, 30, 0.35) 0 1px, transparent 1px 3px),
+    linear-gradient(90deg, #f3dc9b, #c4953f 40%, #e9cd86 60%, #a87a2f);
+}
+
+.page-lines {
+  background-image: repeating-linear-gradient(
+    180deg,
+    transparent 0 0.95em,
+    rgba(60, 40, 25, 0.13) 0.95em 1.15em,
+    transparent 1.15em 1.6em
+  );
+}
+
+/* 성경책 특유의 2단 본문처럼 보이는 가짜 활자 줄 */
+.bible-columns {
+  --line: repeating-linear-gradient(
+    180deg,
+    transparent 0 0.42em,
+    rgba(60, 40, 25, 0.2) 0.42em 0.66em,
+    transparent 0.66em 0.98em
+  );
+  background:
+    linear-gradient(90deg, transparent calc(50% - 0.5px), rgba(60, 40, 25, 0.18) calc(50% - 0.5px) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    var(--line) left top / calc(50% - 0.7em) 100% no-repeat,
+    var(--line) right top / calc(50% - 0.7em) 100% no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, #000 85%, transparent);
+  mask-image: linear-gradient(180deg, #000 85%, transparent);
+}
+
+.gold-text {
+  background: linear-gradient(180deg, #f6e2a8 0%, #d3a654 42%, #8d6726 56%, #e8c97f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.55));
+}
+
+.gold-rule {
+  border-color: rgba(214, 178, 104, 0.75);
+}
+
+/* 펼친 책의 오른쪽 페이지에 있는 느낌: 왼쪽 제본 그림자 */
+.gutter-shadow {
+  background: linear-gradient(
+    90deg,
+    rgba(70, 45, 20, 0.28) 0%,
+    rgba(70, 45, 20, 0.1) 30%,
+    rgba(70, 45, 20, 0) 100%
+  );
+}
+
+/* ───────── 드로잉 (인트로) ───────── */
+
+/* 크림색 스케치북 */
+.sketch-bg {
+  background-color: #f1eadb;
+  background-image:
+    radial-gradient(85% 75% at 62% 58%, rgba(255, 252, 244, 0.75), transparent 72%),
+    radial-gradient(140% 100% at 50% 50%, transparent 55%, rgba(120, 95, 60, 0.14)),
+    var(--noise-light);
+}
+
+/* 성경에 시선이 모이는 갈색 무대: 책 뒤로 따뜻한 빛, 가장자리는 어둡게 */
+.focus-bg {
+  background-color: #2b1d14;
+  background-image:
+    radial-gradient(34% 44% at 50% 48%, rgba(232, 178, 112, 0.26), transparent 72%),
+    radial-gradient(110% 85% at 50% 46%, #4d3524 0%, #2e2017 52%, #170f0a 100%),
+    var(--noise-dark);
+  background-blend-mode: screen, normal, overlay;
+}
+
+/* 손으로 그은 잉크 선: .rough 필터(SVG #pencil)로 살짝 떨림 */
+.ink-line {
+  border: 1.6px solid rgba(43, 33, 27, 0.88);
+}
+.rough {
+  filter: url(#pencil);
+}
+
+/* 빗금 음영 */
+.hatch {
+  background-image: repeating-linear-gradient(-50deg, rgba(43, 33, 27, 0.55) 0 0.8px, transparent 0.8px 5px);
+}
+.hatch-dense {
+  background-image: repeating-linear-gradient(-50deg, rgba(43, 33, 27, 0.6) 0 0.8px, transparent 0.8px 3px);
+}
+.cross-hatch {
+  background-image:
+    repeating-linear-gradient(-50deg, rgba(43, 33, 27, 0.45) 0 0.7px, transparent 0.7px 4.5px),
+    repeating-linear-gradient(40deg, rgba(43, 33, 27, 0.35) 0 0.7px, transparent 0.7px 4.5px);
+}
+/* 책 아래 그림자: 빗금을 타원으로 */
+.hatch-shadow {
+  background-image: repeating-linear-gradient(-50deg, rgba(43, 33, 27, 0.5) 0 1px, transparent 1px 4px);
+  -webkit-mask-image: radial-gradient(closest-side, #000 35%, transparent);
+  mask-image: radial-gradient(closest-side, #000 35%, transparent);
+}
+
+.sketch-cover {
+  background-color: #efe6d2;
+}
+.sketch-endpaper {
+  background-color: #e8dcc2;
+}
+/* 책장 단면: 촘촘한 세로줄 */
+.sketch-edge-x {
+  background-color: #f8f2e4;
+  background-image: repeating-linear-gradient(90deg, rgba(43, 33, 27, 0.42) 0 0.7px, transparent 0.7px 3px);
+}
+.sketch-edge-y {
+  background-color: #f8f2e4;
+  background-image: repeating-linear-gradient(180deg, rgba(43, 33, 27, 0.42) 0 0.7px, transparent 0.7px 3px);
+}
+.pencil-fill {
+  background-color: var(--color-pencil);
+  background-image: repeating-linear-gradient(-50deg, rgba(255, 245, 230, 0.35) 0 0.8px, transparent 0.8px 3px);
+}
+
+/* 엄지 색인 탭: 종이 + 잉크 윤곽, 고르면 빨간 색연필 */
+.sketch-tab {
+  position: relative;
+  background-color: #f8f2e4;
+  color: var(--color-ink);
+  cursor: pointer;
+  transition: color 0.3s, background-color 0.3s;
+}
+.sketch-tab::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1.5px solid rgba(43, 33, 27, 0.88);
+  border-left: 0;
+  border-radius: 0 999px 999px 0;
+  filter: url(#pencil);
+}
+.sketch-tab:hover,
+.sketch-tab:focus-visible,
+.sketch-tab[data-active] {
+  color: var(--color-pencil);
+  background-color: #fbf3e6;
+}
+
+.pen {
+  font-family: var(--font-pen);
+}
+
+/* ───────── 본문 ───────── */
+
+.scripture {
+  font-family: var(--font-scripture);
+  font-feature-settings: "liga", "kern", "onum";
+  hyphens: none;
+}
+
+.ko-text {
+  font-family: var(--font-ko);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.verse-num {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.5em;
+  vertical-align: 0.85em;
+  line-height: 0;
+  margin-right: 0.3em;
+  color: var(--color-gold);
+  letter-spacing: 0.02em;
+  font-variant-numeric: lining-nums;
+}
+
+.blank-input {
+  font: inherit;
+  color: var(--color-ink);
+  background: transparent;
+  border: 0;
+  outline: none;
+  padding: 0 0.05em;
+  margin: 0;
+  text-align: center;
+  caret-color: var(--color-gold);
+  border-radius: 0.18em;
+  transition: background-color 0.25s ease;
+}
+
+.blank-input:focus {
+  background-color: rgba(214, 178, 104, 0.14);
+}
+
+.smallcaps {
+  font-family: var(--font-display);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-variant-numeric: lining-nums;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}

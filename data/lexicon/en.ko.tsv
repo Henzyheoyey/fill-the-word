@@ -1,0 +1,812 @@
+# 영어 → 한국어 힌트 사전 (창세기·요한복음 WEB 빈도 상위 단어)
+# 형식: word|pos|level|meaning|match
+#   pos: n 명사, v 동사, a 형용사, d 부사, p 전치사, r 대명사, c 접속사, m 수사
+#   level: 1(쉬움) ~ 5(어려움) — 빈칸 난이도와 '추천 난이도순' 정렬에 사용
+#   match: 개역한글 본문에서 하이라이트할 대응 표현 (쉼표 구분, 생략 가능)
+father|n|1|아버지|아버지,아비
+son|n|1|아들|아들
+land|n|1|땅, 지역|땅
+came|v|1|왔다 (come의 과거)|
+man|n|1|사람, 남자|사람
+went|v|1|갔다 (go의 과거)|
+sons|n|1|아들들 (son의 복수)|아들
+come|v|1|오다|
+know|v|1|알다|
+earth|n|2|땅, 지구|땅
+years|n|1|해, 년 (year의 복수)|년
+saw|v|1|보았다 (see의 과거)|
+saying|v|2|말하며 (say의 현재분사)|
+hand|n|1|손|손
+wife|n|1|아내|아내
+called|v|1|불렀다, 이름 지었다 (call의 과거)|
+took|v|1|가졌다, 데려갔다 (take의 과거)|
+sent|v|2|보냈다 (send의 과거·과거분사)|보내
+name|n|1|이름|이름
+answered|v|2|대답했다 (answer의 과거)|대답
+give|v|1|주다|
+things|n|1|것들, 일들 · all things = 만물|만물
+day|n|1|날, 낮|날
+house|n|1|집|집
+let|v|1|~하게 하다, 허락하다|
+see|v|1|보다|
+made|v|1|만들었다, 지었다 (make의 과거·과거분사)|지은
+brother|n|1|형제|형제
+place|n|1|곳, 장소|곳
+world|n|1|세상, 세계|세상
+away|d|2|멀리, 떠나서|
+life|n|1|생명, 삶|생명
+became|v|2|~이 되었다 (become의 과거)|
+gave|v|1|주었다 (give의 과거)|
+days|n|1|날들, 시대 (day의 복수)|날
+lived|v|1|살았다 (live의 과거)|
+brothers|n|1|형제들|형제
+children|n|1|아이들, 자녀 (child의 복수)|자녀,자식
+men|n|1|사람들, 남자들 (man의 복수)|사람
+hundred|m|2|백(100)|백
+servant|n|3|종, 하인|종
+tell|v|1|말하다, 알리다|
+disciples|n|4|제자들|제자
+take|v|1|가지다, 데려가다|
+daughters|n|2|딸들|딸
+put|v|1|두다, 놓다|
+himself|r|2|그 자신|
+spoke|v|2|말했다 (speak의 과거)|
+heard|v|1|들었다 (hear의 과거)|
+servants|n|3|종들, 하인들|종
+believe|v|2|믿다|믿
+good|a|1|좋은, 선한|좋
+brought|v|2|가져왔다, 데려왔다 (bring의 과거)|
+told|v|1|말했다, 알렸다 (tell의 과거)|
+eyes|n|1|눈들 (eye의 복수)|눈
+seven|m|1|일곱(7)|일곱
+more|d|1|더, 더 많은|
+way|n|1|길, 방법|길
+time|n|1|때, 시간|때
+chief|n|3|우두머리, 장(長)|
+given|v|2|주어진 (give의 과거분사)|
+water|n|1|물|물
+blessed|v|3|복을 주었다, 복 받은 (bless의 과거)|복
+make|v|1|만들다|
+daughter|n|2|딸|딸
+bore|v|4|낳았다 (bear의 과거)|낳
+offspring|n|4|자손, 씨|자손
+city|n|1|도시, 성|성
+bring|v|1|가져오다, 데려오다|
+found|v|2|찾았다, 발견했다 (find의 과거)|
+old|a|1|늙은, 오래된|늙
+field|n|2|들, 밭|들,밭
+king|n|1|왕|왕
+bread|n|2|빵, 떡|떡
+well|n|2|우물; 잘|우물
+born|v|2|태어난 (bear의 과거분사)|
+food|n|1|음식, 양식|양식
+eat|v|1|먹다|먹
+people|n|1|사람들, 백성|백성
+woman|n|1|여자|여자
+another|r|2|또 다른 하나|
+great|a|1|큰, 위대한|큰
+flesh|n|4|육체, 살|육체
+set|v|2|두다, 세우다|
+among|p|2|~가운데, ~사이에|가운데
+comes|v|1|오다 (come의 3인칭 단수)|
+live|v|1|살다|
+died|v|1|죽었다 (die의 과거)|죽
+word|n|1|말씀, 말|말씀
+sheep|n|2|양|양
+many|a|1|많은|
+livestock|n|4|가축|가축,짐승
+ground|n|2|땅, 지면|땅
+die|v|1|죽다|죽
+voice|n|2|목소리, 음성|소리
+night|n|1|밤|밤
+near|p|2|가까이|가까
+other|a|1|다른|
+asked|v|1|물었다, 구했다 (ask의 과거)|
+light|n|1|빛|빛
+own|a|2|자신의|
+going|v|1|가는 (go의 현재분사)|
+money|n|1|돈, 은|돈
+spirit|n|3|영, 성령|영
+named|v|2|이름이 ~인, 이름 지었다|이름
+seen|v|2|본 (see의 과거분사)|
+little|a|1|작은, 어린|
+first|a|1|첫째의, 처음|처음
+face|n|1|얼굴|얼굴
+speak|v|1|말하다|
+words|n|1|말씀들, 말들|말씀
+loved|v|1|사랑했다 (love의 과거)|사랑
+waters|n|2|물들, 물 (복수형)|물
+thing|n|1|것, 일|
+left|v|2|떠났다; 왼쪽|
+lifted|v|3|들어 올렸다 (lift의 과거)|
+five|m|1|다섯(5)|다섯
+according|p|3|~에 따라|대로
+truth|n|3|진리, 진실|진리
+sky|n|1|하늘|하늘
+both|r|2|둘 다|
+sister|n|1|누이, 자매|누이
+flocks|n|4|양 떼|양떼
+drink|v|1|마시다|마시
+dream|n|2|꿈|꿈
+dead|a|2|죽은|죽은
+coming|v|1|오는 (come의 현재분사)|
+taken|v|2|가져간, 취한 (take의 과거분사)|
+mother|n|1|어머니|어머니,어미
+young|a|1|젊은, 어린|
+certainly|d|3|확실히, 정녕|
+feast|n|4|잔치, 명절|명절,잔치
+living|a|2|살아 있는|생물
+male|n|3|남자, 수컷|남자
+evil|a|3|악한|악
+rose|v|3|일어났다 (rise의 과거)|일어
+ship|n|1|배|배
+covenant|n|5|언약|언약
+nothing|r|2|아무것도 ~없음|
+famine|n|5|기근, 흉년|기근,흉년
+grain|n|3|곡식|곡식
+like|p|1|~처럼, ~같이|
+knew|v|1|알았다 (know의 과거)|
+head|n|1|머리|머리
+hands|n|1|손들 (hand의 복수)|손
+law|n|3|율법, 법|율법
+heaven|n|2|하늘, 천국|하늘
+believed|v|2|믿었다 (believe의 과거)|믿
+multitude|n|5|무리, 큰 무리|무리
+commanded|v|3|명령했다 (command의 과거)|명
+ate|v|2|먹었다 (eat의 과거)|먹
+themselves|r|2|그들 자신|
+flock|n|4|(양) 떼|떼
+find|v|1|찾다|찾
+love|v|1|사랑하다|사랑
+stone|n|1|돌|돌
+sin|n|3|죄|죄
+kill|v|2|죽이다|죽이
+wives|n|2|아내들 (wife의 복수)|아내
+works|n|3|일들, 행위들|일
+female|n|3|여자, 암컷|여자
+tree|n|1|나무|나무
+sight|n|3|보는 것, 목전|목전
+keep|v|2|지키다, 유지하다|지키
+myself|r|2|나 자신|
+conceived|v|5|임신했다 (conceive의 과거)|잉태
+everyone|r|2|모든 사람|
+bless|v|3|복을 주다, 축복하다|복
+camels|n|3|낙타들|약대
+master|n|3|주인|주인
+unless|c|4|~하지 않으면|
+morning|n|1|아침|아침
+together|d|2|함께|함께
+afraid|a|2|두려워하는|두려
+firstborn|n|5|장자, 맏아들|장자
+tent|n|2|장막, 천막|장막
+laid|v|3|두었다, 눕혔다 (lay의 과거)|
+lay|v|3|누웠다 (lie의 과거); 두다|
+ask|v|1|묻다, 구하다|구하
+fruit|n|1|열매, 과일|열매
+kind|n|2|종류|종류
+opened|v|1|열었다 (open의 과거)|열
+become|v|2|~이 되다|
+hear|v|1|듣다|듣
+thirty|m|2|삼십(30)|삼십
+toward|p|3|~을 향하여|향
+still|d|2|아직, 여전히|
+judge|v|4|심판하다, 재판하다|심판
+stood|v|2|섰다 (stand의 과거)|섰
+feet|n|1|발 (foot의 복수)|발
+boy|n|1|소년, 아이|아이
+death|n|2|죽음|죽음,사망
+send|v|1|보내다|보내
+second|a|1|두 번째의|둘째
+surely|d|3|정녕, 반드시|정녕
+lest|c|5|~하지 않도록|
+door|n|1|문|문
+receive|v|3|받다, 영접하다|영접
+anyone|r|2|누구든지|
+child|n|1|아이, 자식|아이,자식
+heart|n|2|마음|마음
+back|d|1|뒤로, 다시|
+relatives|n|4|친척들|친척
+bowed|v|4|절했다 (bow의 과거)|절하
+get|v|1|얻다, 가지다|
+cup|n|1|잔, 컵|잔
+glory|n|4|영광|영광
+surface|n|3|표면, 지면|지면
+greater|a|3|더 큰 (great의 비교급)|
+sea|n|1|바다|바다
+multiply|v|4|번성하다, 늘어나다|번성
+garden|n|1|동산, 정원|동산
+whatever|r|3|무엇이든지|
+looked|v|1|보았다 (look의 과거)|
+wine|n|2|포도주|포도주
+nations|n|3|민족들, 나라들|민족
+concerning|p|4|~에 관하여|대하여
+full|a|1|가득 찬|가득
+stayed|v|2|머물렀다 (stay의 과거)|
+sat|v|1|앉았다 (sit의 과거)|앉
+known|v|2|알려진 (know의 과거분사)|
+blind|a|3|눈먼|소경
+above|p|2|~위에|위
+gathered|v|3|모았다, 모였다 (gather의 과거)|모
+birds|n|1|새들|새
+animal|n|1|동물, 짐승|짐승
+bear|v|3|낳다; 지다, 견디다|낳
+blood|n|2|피|피
+high|a|1|높은|높
+returned|v|2|돌아왔다 (return의 과거)|돌아
+spoken|v|3|말한 (speak의 과거분사)|
+wept|v|5|울었다 (weep의 과거)|울
+eternal|a|4|영원한|영원
+disciple|n|4|제자|제자
+generations|n|4|세대들, 대대|대대
+river|n|1|강|강
+four|m|1|넷(4)|넷
+sake|n|4|~을 위함, 까닭|위하
+ten|m|1|열(10)|
+entered|v|2|들어갔다 (enter의 과거)|들어
+cattle|n|3|소, 가축|소
+circumcised|v|5|할례를 받은 (circumcise의 과거분사)|할례
+bury|v|3|장사하다, 묻다|장사
+tomb|n|4|무덤|무덤
+standing|v|2|서 있는 (stand의 현재분사)|
+kept|v|2|지켰다 (keep의 과거)|지키
+buy|v|1|사다|
+testify|v|5|증언하다, 증거하다|증거
+true|a|1|참된, 진실한|참
+written|v|2|쓰인, 기록된 (write의 과거분사)|기록
+beginning|n|2|태초, 시작, 처음|태초,처음
+evening|n|1|저녁|저녁
+fruitful|a|4|열매가 많은, 생육하는|생육
+work|n|1|일, 행위|일
+listen|v|1|듣다, 귀 기울이다|듣
+forty|m|2|사십(40)|사십
+destroy|v|3|멸하다, 파괴하다|멸
+off|d|2|떨어져, 벗어나|
+mountain|n|1|산|산
+donkeys|n|2|나귀들|나귀
+fathers|n|2|조상들, 아버지들|조상,열조
+peace|n|2|평화, 평안|평안,평강
+ran|v|1|달렸다 (run의 과거)|달려
+around|p|1|주위에|
+indeed|d|3|참으로, 실로|
+believes|v|2|믿다 (believe의 3인칭 단수)|믿
+middle|n|2|가운데, 중간|가운데
+third|a|1|세 번째의|세째
+everything|r|1|모든 것|
+finished|v|2|끝냈다, 마쳤다 (finish의 과거)|
+soul|n|3|영혼, 생명|영혼
+much|a|1|많은|
+birth|n|2|출생, 탄생|
+fell|v|2|떨어졌다, 엎드렸다 (fall의 과거)|
+mouth|n|1|입|입
+twelve|m|1|열둘(12)|열 두
+favor|n|4|은혜, 호의|은혜
+alive|a|2|살아 있는|
+year|n|1|해, 년|해
+nation|n|3|민족, 나라|민족,나라
+priest|n|4|제사장|제사장
+yourselves|r|2|너희 자신|
+follow|v|2|따르다|좇
+such|a|2|그러한|
+gone|v|2|간 (go의 과거분사)|
+cried|v|2|울었다, 외쳤다 (cry의 과거)|
+dreamed|v|3|꿈꾸었다 (dream의 과거)|꿈
+remain|v|3|남다, 거하다|거하
+seek|v|3|찾다, 구하다|찾
+priests|n|4|제사장들|제사장
+hour|n|1|시간, 때|때
+temple|n|3|성전|성전
+alone|a|2|홀로|홀로
+leave|v|1|떠나다, 남기다|떠나
+east|n|1|동쪽|동방
+today|d|1|오늘|오늘
+whoever|r|3|누구든지|
+dwell|v|5|거하다, 살다|거하
+righteous|a|5|의로운|의인
+yourself|r|2|너 자신|
+altar|n|5|제단|단
+never|d|1|결코 ~않다|
+look|v|1|보다|
+youngest|a|3|막내의, 가장 어린|막내
+herds|n|4|소 떼, 가축 떼|
+right|a|1|오른쪽의; 옳은|오른
+buried|v|3|장사되었다, 묻었다 (bury의 과거)|장사
+angel|n|3|천사, 사자|사자
+stay|v|1|머물다|
+fulfilled|v|4|이루어진, 성취된 (fulfill의 과거분사)|응하
+received|v|3|받았다 (receive의 과거)|영접
+judgment|n|4|심판, 판단|심판
+darkness|n|2|어둠|어두움,흑암
+signs|n|2|표적들, 표시|표적
+animals|n|1|동물들, 짐승들|짐승
+whole|a|2|온, 전체의|온
+husband|n|2|남편|남편
+passed|v|2|지나갔다 (pass의 과거)|지나
+built|v|2|지었다, 쌓았다 (build의 과거)|쌓
+eight|m|1|여덟(8)|여덟
+nine|m|1|아홉(9)|아홉
+twenty|m|1|스물(20)|이십
+outside|d|1|밖에|밖
+month|n|1|달, 월|월
+country|n|1|나라, 지방|
+departed|v|4|떠났다 (depart의 과거)|떠나
+wilderness|n|5|광야|광야
+meet|v|1|만나다|만나
+anything|r|1|무엇이든|
+age|n|1|나이|나이
+gate|n|2|문, 성문|문
+pillar|n|5|기둥|기둥
+cave|n|3|굴, 동굴|굴
+younger|a|2|더 어린|아우
+last|a|1|마지막의|마지막
+witness|n|4|증인, 증거|증거
+bound|v|4|묶었다 (bind의 과거)|결박
+draw|v|3|긷다, 끌어내다|긷
+sold|v|2|팔았다 (sell의 과거)|팔
+glorified|v|5|영광을 받은 (glorify의 과거분사)|영광
+fish|n|1|물고기|고기
+eaten|v|2|먹은 (eat의 과거분사)|먹
+return|v|2|돌아오다|돌아
+forever|d|2|영원히|영원
+angry|a|1|화난|노
+filled|v|2|채웠다 (fill의 과거)|채
+end|n|1|끝|끝
+fifty|m|1|오십(50)|오십
+cause|v|3|~하게 하다; 원인|
+pass|v|2|지나가다|지나
+delivered|v|4|건졌다, 넘겨주었다 (deliver의 과거)|
+garment|n|5|옷, 의복|옷
+blessing|n|3|축복|복
+silver|n|2|은|은
+arise|v|4|일어나다|일어
+bought|v|2|샀다 (buy의 과거)|
+prophet|n|4|선지자, 예언자|선지자
+goats|n|2|염소들|염소
+hated|v|2|미워했다 (hate의 과거)|미워
+chiefs|n|3|족장들|족장
+speaks|v|1|말하다 (speak의 3인칭 단수)|
+created|v|3|창조했다 (create의 과거)|창조
+history|n|3|역사, 내력|대략
+same|a|1|같은|
+call|v|1|부르다|부르
+names|n|1|이름들|이름
+presence|n|4|앞, 면전|앞
+greatly|d|3|크게, 심히|심히
+turned|v|2|돌이켰다 (turn의 과거)|돌
+offering|n|4|제물, 예물|제물,예물
+times|n|1|번, 때 (time의 복수)|
+side|n|1|옆, 쪽|편
+flood|n|3|홍수|홍수
+six|m|1|여섯(6)|여섯
+families|n|2|가족들, 족속|족속
+fear|n|2|두려움|두려
+far|d|1|멀리|멀
+served|v|3|섬겼다 (serve의 과거)|섬기
+since|c|3|~이후로, ~이므로|
+serve|v|3|섬기다|섬기
+sees|v|1|보다 (see의 3인칭 단수)|
+wash|v|1|씻다|씻
+early|d|2|일찍|일찍
+arose|v|4|일어났다 (arise의 과거)|일어
+dug|v|4|팠다 (dig의 과거)|
+certain|a|3|어떤, 확실한|
+want|v|1|원하다|원
+revealed|v|4|드러내었다, 나타난 (reveal의 과거)|나타
+reigned|v|5|다스렸다 (reign의 과거)|치리
+tunic|n|5|겉옷, 튜닉|옷
+carry|v|2|나르다|
+prison|n|3|감옥|옥
+officers|n|4|관리들, 하속들|하속
+testified|v|5|증언했다 (testify의 과거)|증거
+glorify|v|5|영광스럽게 하다|영광
+divided|v|3|나누었다 (divide의 과거)|나누
+expanse|n|5|궁창, 넓은 공간|궁창
+creeping|a|5|기어 다니는|기는
+walked|v|1|걸었다 (walk의 과거)|
+gather|v|3|모으다|모으
+clean|a|1|깨끗한, 정결한|정결
+remains|v|3|남아 있다, 거하다|
+lives|n|2|생명들; 살다(3인칭)|
+got|v|1|얻었다 (get의 과거)|
+traveled|v|2|여행했다, 옮겼다 (travel의 과거)|
+show|v|1|보여 주다|보이
+possessions|n|4|소유물, 재산|소유
+appeared|v|3|나타났다 (appear의 과거)|나타
+foreigner|n|4|이방인, 나그네|나그네
+happen|v|2|일어나다, 생기다|
+cities|n|2|도시들, 성들|성
+walk|v|1|걷다|
+pieces|n|2|조각들, 개|
+possession|n|4|소유, 기업|소유,기업
+lie|v|2|눕다; 거짓말하다|
+bow|v|4|절하다|절하
+captain|n|3|대장, 장관|장관
+swore|v|5|맹세했다 (swear의 과거)|맹세
+worship|v|4|예배하다, 경배하다|예배,경배
+lady|n|2|부인, 숙녀|
+pitcher|n|4|물동이|물동이
+loves|v|1|사랑하다 (love의 3인칭 단수)|사랑
+neck|n|2|목|목
+speckled|a|5|점 있는, 얼룩덜룩한|점
+ones|r|1|것들, 사람들|
+present|n|3|선물, 예물|예물
+vine|n|4|포도나무|포도나무
+thin|a|2|얇은, 마른|파리
+heads|n|1|머리들|머리
+sack|n|4|자루|자루
+washed|v|1|씻었다 (wash의 과거)|씻
+already|d|2|이미|이미
+gives|v|1|주다 (give의 3인칭 단수)|
+boat|n|1|배, 작은 배|배
+seed|n|2|씨, 씨앗|씨
+bird|n|1|새|새
+dust|n|3|먼지, 흙|흙,티끌
+gold|n|1|금|금
+sleep|n|1|잠|잠
+cursed|v|4|저주받은 (curse의 과거분사)|저주
+listened|v|2|들었다 (listen의 과거)|
+garments|n|5|옷들, 의복|옷
+sword|n|3|칼, 검|칼
+killed|v|2|죽였다 (kill의 과거)|죽이
+sign|n|2|표적, 표시|표적,증거
+truly|d|3|진실로, 참으로|진실로
+seventy|m|2|칠십(70)|칠십
+began|v|2|시작했다 (begin의 과거)|시작
+sixty|m|2|육십(60)|육십
+household|n|3|가족, 집안|권속
+remember|v|2|기억하다|기억
+drank|v|2|마셨다 (drink의 과거)|마시
+within|p|3|~안에|안
+plain|n|4|평지, 들|들
+severe|a|5|심한, 극심한|심
+exceedingly|d|5|극히, 심히|심히
+valley|n|3|골짜기|골짜기
+kings|n|1|왕들|왕
+fled|v|4|도망했다 (flee의 과거)|도망
+body|n|1|몸|몸
+next|a|1|다음의|
+hurried|v|3|서둘렀다 (hurry의 과거)|급히
+kindness|n|3|친절, 인자|인애,은혜
+cast|v|4|던지다|던지
+swear|v|5|맹세하다|맹세
+oath|n|5|맹세|맹세
+none|r|3|아무도 ~않다|
+thigh|n|5|허벅지, 환도뼈|환도뼈
+spring|n|2|샘; 봄|샘
+speaking|v|1|말하는 (speak의 현재분사)|
+feed|v|2|먹이다|먹이
+womb|n|5|태, 자궁|태
+venison|n|5|사냥한 고기|고기
+kissed|v|2|입 맞추었다 (kiss의 과거)|입맞
+lying|v|3|누워 있는; 거짓말하는|
+looking|v|1|보는 (look의 현재분사)|
+without|p|2|~없이|없이
+bearer|n|5|(술 맡은) 관원, 나르는 사람|관원
+sacks|n|4|자루들|자루
+sought|v|5|찾았다, 구했다 (seek의 과거)|찾
+souls|n|3|영혼들, 사람들|
+shepherd|n|3|목자|목자
+testimony|n|5|증언, 증거|증거
+joy|n|3|기쁨|기쁨
+neither|c|4|~도 아니다|
+affection|n|5|애정|
+always|d|1|항상|항상
+bearing|v|4|낳는, 지닌 (bear의 현재분사)|
+creeps|v|5|기어가다 (creep의 3인칭 단수)|기는
+front|n|2|앞|앞
+serpent|n|5|뱀|뱀
+knowing|v|2|아는 (know의 현재분사)|
+guard|n|3|경비, 시위대|시위대
+speech|n|3|말, 언어|언어
+beautiful|a|1|아름다운|아름다
+mighty|a|4|강한, 능한|능
+establish|v|5|세우다|세우
+remembered|v|2|기억했다 (remember의 과거)|기억
+burnt|a|4|불에 탄 · burnt offering = 번제|번제
+everlasting|a|5|영원한|영원
+lands|n|2|땅들, 나라들|땅
+elder|a|3|손위의, 나이 많은|
+understand|v|2|이해하다, 깨닫다|깨닫
+lift|v|3|들어 올리다|
+led|v|3|이끌었다 (lead의 과거)|인도
+portion|n|5|몫, 분깃|분깃
+donkey|n|2|나귀|나귀
+broken|v|3|깨진 (break의 과거분사)|
+whether|c|4|~인지 아닌지|
+grew|v|2|자랐다 (grow의 과거)|자라
+pray|v|2|기도하다; 청하다|
+hears|v|1|듣다 (hear의 3인칭 단수)|듣
+borne|v|5|낳은 (bear의 과거분사)|낳
+clothing|n|3|옷, 의복|옷
+followed|v|2|따라갔다 (follow의 과거)|좇
+company|n|3|무리, 일행|
+wages|n|4|품삯, 임금|품삯
+streaked|a|5|줄무늬가 있는, 아롱진|아롱
+white|a|1|흰|흰
+power|n|2|권세, 힘|권세
+heap|n|5|무더기|무더기
+met|v|2|만났다 (meet의 과거)|만나
+troubled|a|4|근심하는, 괴로운|근심
+raise|v|3|일으키다, 들다|일으키
+baker|n|4|빵 굽는 사람, 떡 굽는 관원|떡 굽는
+spies|n|4|정탐꾼들|정탐
+happens|v|2|일어나다 (happen의 3인칭 단수)|
+sorrow|n|4|슬픔|슬픔
+hates|v|2|미워하다 (hate의 3인칭 단수)|미워
+receives|v|3|받다 (receive의 3인칭 단수)|영접
+honor|n|3|존귀, 영예|존귀
+immediately|d|3|즉시|
+taught|v|2|가르쳤다 (teach의 과거)|가르치
+betray|v|5|배신하다, 팔다|
+demon|n|4|귀신|귀신
+deep|n|3|깊음, 깊은 물|깊음
+divide|v|3|나누다|나누
+trees|n|1|나무들|나무
+creature|n|4|생물, 피조물|생물
+seventh|a|2|일곱째의|일곱째
+desire|n|4|욕망, 소원|사모
+labor|n|4|수고, 노동|수고
+fat|n|3|기름, 살진|살진
+ninety|m|2|구십(90)|구십
+grieved|v|5|근심했다, 슬퍼했다 (grieve의 과거)|근심
+wood|n|1|나무, 장작|나무
+righteousness|n|5|의, 의로움|의
+mountains|n|1|산들|산
+covered|v|2|덮었다 (cover의 과거)|덮
+wind|n|1|바람|바람
+stopped|v|1|멈췄다 (stop의 과거)|
+dove|n|3|비둘기|비둘기
+abroad|d|4|널리, 사방에|
+ourselves|r|2|우리 자신|
+enter|v|2|들어가다|들어가
+herdsmen|n|5|목자들, 목축하는 자들|목자
+struck|v|4|쳤다 (strike의 과거)|치
+goods|n|3|물건, 재물|재물
+except|p|3|~을 제외하고|
+sun|n|1|해, 태양|해
+seeing|v|1|보는 (see의 현재분사)|
+throughout|p|4|~전역에, 내내|
+peoples|n|3|민족들|민족
+behind|p|2|~뒤에|뒤
+command|n|3|명령|명
+angels|n|3|천사들|사자
+else|d|2|그 밖의|
+escape|v|3|도망하다, 피하다|도망
+shown|v|3|보여 준 (show의 과거분사)|
+fire|n|1|불|불
+drew|v|4|길었다, 끌었다 (draw의 과거)|
+journey|n|3|여정, 길|길
+room|n|1|방, 자리|
+enough|a|2|충분한|족
+few|a|1|적은, 몇몇의|
+savory|a|5|맛있는 · savory food = 별미|별미
+takes|v|1|가지다 (take의 3인칭 단수)|
+spotted|a|5|점 있는|점
+answer|v|1|대답하다|대답
+stolen|v|4|도둑맞은 (steal의 과거분사)|도적
+fed|v|3|먹였다 (feed의 과거)|먹이
+rods|n|5|가지들, 막대기들|가지
+gods|n|3|신들|신
+prostitute|n|5|창녀|창기
+beyond|p|4|~너머|건너편
+pit|n|4|구덩이|구덩이
+interpretation|n|5|해석, 해몽|해석
+interpreted|v|5|해석했다 (interpret의 과거)|해석
+ugly|a|2|못생긴, 흉한|흉
+perish|v|5|멸망하다|멸망
+release|v|4|놓아주다|놓
+ruler|n|4|다스리는 자, 관원|관원
+commandment|n|5|계명|계명
+someone|r|1|누군가|
+free|a|1|자유로운|자유
+weeping|v|5|우는 (weep의 현재분사)|울
+wrote|v|2|썼다 (write의 과거)|기록
+testifies|v|5|증언하다 (testify의 3인칭 단수)|증거
+seeks|v|3|찾다, 구하다 (seek의 3인칭 단수)|구하
+sins|n|3|죄들|죄
+parents|n|1|부모|부모
+soldiers|n|3|군인들|군병
+crucify|v|5|십자가에 못 박다|십자가
+crucified|v|5|십자가에 못 박힌|십자가
+# ── 시편·잠언·누가복음 빈도 상위 단어 ──
+lord|n|1|주, 여호와 (구약의 LORD = 여호와)|여호와,주께,주의
+wicked|a|4|악한 · the wicked = 악인|악인,악한
+before|p|1|~앞에, ~전에|앞에
+against|p|2|~에 맞서, ~을 거슬러|대적,거스려
+loving|a|3|사랑하는 · loving kindness = 인자|인자
+praise|v|3|찬양하다, 찬송하다|찬송,찬양
+over|p|1|~위에, ~을 다스려|위에
+enemies|n|3|원수들 (enemy의 복수)|원수
+nor|c|3|~도 아니다|
+lips|n|2|입술|입술
+poor|a|2|가난한|가난
+wise|a|2|지혜로운|지혜로운,지혜자
+strength|n|3|힘|힘
+salvation|n|4|구원|구원
+understanding|n|4|명철, 깨달음|명철
+ways|n|2|길, 행위 (way의 복수)|길,행위
+wisdom|n|3|지혜|지혜
+tongue|n|2|혀|혀
+sing|v|1|노래하다|노래
+thanks|n|2|감사 · give thanks = 감사하다|감사
+rejoice|v|3|기뻐하다, 즐거워하다|즐거워,기뻐
+help|n|1|도움, 돕다|도움,도우
+knowledge|n|3|지식|지식
+endures|v|4|지속되다, 영원하다 (endure의 3인칭 단수)|영원
+heavens|n|2|하늘 (heaven의 복수)|하늘
+refuge|n|4|피난처|피난처
+glad|a|2|기쁜, 즐거운|기뻐,즐거워
+hate|v|2|미워하다|미워
+iniquity|n|5|죄악|죄악
+holy|a|2|거룩한|거룩
+upright|a|4|정직한|정직
+trouble|n|2|환난, 어려움|환난
+fool|n|2|미련한 자, 어리석은 자|미련한
+statutes|n|5|율례 (statute의 복수)|율례
+anger|n|2|분노, 노|노,분
+wrath|n|4|진노|진노
+turn|v|1|돌이키다, 돌다|돌이
+deliver|v|3|건지다, 구원하다|건지,건져
+cut|v|1|자르다, 끊다|끊
+rock|n|2|바위, 반석|반석
+delight|n|3|기쁨, 즐거움|즐거워,기뻐
+praises|n|3|찬송, 찬양 (praise의 복수)|찬송,찬양
+mercy|n|3|자비, 긍휼|긍휼
+save|v|2|구원하다|구원
+justice|n|3|공의, 정의|공의,공평
+cry|v|2|부르짖다, 울다|부르짖
+commandments|n|4|계명들 (commandment의 복수)|계명
+adversaries|n|5|대적들 (adversary의 복수)|대적
+rise|v|2|일어나다|일어나
+prayer|n|2|기도|기도
+established|v|4|세워진, 견고한 (establish의 과거분사)|견고,세우
+strong|a|1|강한|강한,강하
+rich|a|1|부유한|부한,부자
+fall|v|1|넘어지다, 떨어지다|넘어지,엎드러
+hope|n|1|소망, 희망|소망
+generation|n|3|세대, 대|대대,세대
+deeds|n|3|행위, 행사|행사,행위
+trust|v|3|신뢰하다, 의지하다|의지
+behold|v|4|보라 (옛 표현)|보라,볼찌어다
+hearts|n|2|마음들 (heart의 복수)|마음
+ear|n|1|귀|귀
+needy|a|4|궁핍한|궁핍
+exalted|v|4|높여진, 높임 받은 (exalt의 과거분사)|높
+enemy|n|2|원수, 적|원수
+forget|v|2|잊다|잊
+wickedness|n|4|악, 악행|악
+lies|n|2|거짓말들 (lie의 복수)|거짓
+neighbor|n|2|이웃|이웃
+song|n|1|노래|노래
+counsel|n|4|조언, 모략|모략,교훈
+faithfulness|n|4|성실, 신실함|성실
+eye|n|1|눈|눈
+afflicted|a|5|고난 받는, 곤고한|곤고,고난
+precepts|n|5|법도, 교훈|법도
+path|n|2|길, 오솔길|길
+sit|v|1|앉다|앉
+inheritance|n|4|유산, 기업|기업
+wait|v|1|기다리다|기다리
+shame|n|3|수치, 부끄러움|수치,부끄러
+riches|n|3|재물, 부|재물
+shield|n|3|방패|방패
+destruction|n|4|멸망, 파멸|멸망,패망
+bones|n|2|뼈들 (bone의 복수)|뼈
+throne|n|3|왕좌, 보좌|보좌
+declare|v|3|선포하다, 전하다|선포,전파
+hidden|a|3|숨겨진|숨기
+disappointed|a|4|실망한, 수치를 당한|수치
+places|n|1|장소들 (place의 복수)|곳
+ordinances|n|5|규례들 (ordinance의 복수)|규례,법도
+forsake|v|4|버리다|버리
+hold|v|1|붙잡다|붙잡
+continually|d|4|끊임없이, 항상|항상
+paths|n|2|길들 (path의 복수)|길
+hide|v|2|숨기다, 숨다|숨기,숨으
+friend|n|1|친구, 벗|친구
+saints|n|4|성도들 (saint의 복수)|성도
+merciful|a|4|자비로운, 긍휼히 여기는|긍휼
+silent|a|3|잠잠한|잠잠
+reproach|n|5|비방, 훼방|훼방,비방
+healed|v|3|고쳐진, 나은 (heal의 과거·과거분사)|고치,나으
+proud|a|3|교만한|교만
+princes|n|3|방백들, 고관들 (prince의 복수)|방백
+instruction|n|4|훈계, 가르침|훈계
+thoughts|n|3|생각들 (thought의 복수)|생각
+sanctuary|n|5|성소|성소
+teach|v|1|가르치다|가르치
+friends|n|1|친구들 (friend의 복수)|친구
+teaching|n|2|가르침, 가르치는|가르치
+parable|n|4|비유|비유
+fools|n|2|미련한 자들 (fool의 복수)|미련한
+prophets|n|3|선지자들 (prophet의 복수)|선지자
+sinners|n|3|죄인들 (sinner의 복수)|죄인
+new|a|1|새로운|새
+foot|n|1|발|발
+keeps|v|2|지키다 (keep의 3인칭 단수)|지키
+wealth|n|3|재물, 부|재물
+foolish|a|3|어리석은, 미련한|미련
+folly|n|5|어리석음, 미련|미련
+knows|v|1|알다 (know의 3인칭 단수)|아시
+consider|v|3|생각하다, 살피다|생각
+gates|n|2|문들 (gate의 복수)|문
+faithful|a|3|신실한, 충성된|충성,신실
+walks|v|1|걷다, 행하다 (walk의 3인칭 단수)|행하
+moved|v|3|흔들리다 (move의 과거분사)|요동
+ears|n|1|귀들 (ear의 복수)|귀
+simple|a|4|어리석은, 단순한|어리석은
+table|n|1|상, 식탁|상
+perverse|a|5|패역한, 사악한|패역
+demons|n|4|귀신들 (demon의 복수)|귀신
+deceitful|a|5|속이는, 궤사한|궤사,속이
+abundance|n|4|풍성함|풍성
+violence|n|4|강포, 폭력|강포
+satisfied|a|3|만족한, 배부른|만족,배부
+saved|v|2|구원받은 (save의 과거분사)|구원
+anointed|a|5|기름 부음 받은|기름
+assembly|n|4|회중, 모임|회중
+oil|n|2|기름|기름
+strife|n|5|다툼|다툼
+chosen|a|3|택함 받은 (choose의 과거분사)|택하
+abomination|n|5|가증한 것|가증
+multitudes|n|4|무리들 (multitude의 복수)|무리
+distress|n|4|환난, 고통|환난,고통
+watch|v|2|지켜보다, 지키다|지키
+rebuke|v|4|꾸짖다, 책망하다|책망,꾸짖
+arrows|n|3|화살들 (arrow의 복수)|살
+triumph|v|4|이기다, 승리하다|이기
+steps|n|2|걸음들 (step의 복수)|걸음
+shadow|n|3|그림자, 그늘|그늘,그림자
+worthy|a|4|합당한, 가치 있는|합당
+lamp|n|3|등불|등불
+obey|v|3|순종하다|순종
+pay|v|2|갚다, 지불하다|갚
+kingdom|n|2|나라, 왕국|나라
+false|a|2|거짓된|거짓
+depart|v|4|떠나다|떠나
+snare|n|5|올무, 덫|올무
+scribes|n|4|서기관들 (scribe의 복수)|서기관
+vain|a|4|헛된|헛
+pleasure|n|3|기쁨, 즐거움|기뻐
+open|v|1|열다|열
+tears|n|2|눈물들 (tear의 복수)|눈물
+lion|n|2|사자|사자
+integrity|n|5|완전함, 성실|완전
+prepared|v|3|준비된, 예비된 (prepare의 과거분사)|예비
+reward|n|3|상, 보상|상급
+youth|n|3|젊음, 어린 시절|어려서,소년
+testimonies|n|5|증거들 (testimony의 복수)|증거
+inherit|v|4|상속하다, 기업으로 얻다|기업
+clothed|v|3|옷 입은 (clothe의 과거분사)|입
+dwelling|n|4|거처, 처소|거처,처소
+grass|n|2|풀|풀
+rejected|v|4|버림받은 (reject의 과거분사)|버린,버리
+rest|n|2|쉼, 안식|안식
+increase|v|3|늘어나다, 더하다|더하
+desert|n|3|광야, 사막|광야
+finds|v|1|찾다 (find의 3인칭 단수)|찾
+sluggard|n|5|게으른 자|게으른
+rod|n|4|막대기, 매|막대기
+bed|n|1|침상|침상
+shine|v|2|비추다, 빛나다|비취
+shout|v|3|외치다|외치
+ready|a|2|준비된|예비
+rain|n|1|비|비
+wings|n|2|날개들 (wing의 복수)|날개
+sacrifice|n|3|제사, 희생 제물|제사,제물
+lack|v|3|부족하다|부족
+leads|v|2|인도하다 (lead의 3인칭 단수)|인도
+harp|n|3|수금 (하프)|수금
+spread|v|3|펴다, 퍼지다|펴
+women|n|1|여자들 (woman의 복수)|여자
+hungry|a|2|배고픈, 주린|주린
+astray|d|5|길을 잃고|그릇
+wonders|n|4|기사, 놀라운 일들 (wonder의 복수)|기사
+depths|n|5|깊은 곳 (depth의 복수)|깊은
+poverty|n|4|가난|가난
+authority|n|4|권세, 권위|권세
+arrogant|a|5|교만한, 오만한|교만,오만
+straight|a|3|곧은, 바른|곧
+suddenly|d|3|갑자기|홀연
+tower|n|3|망대|망대
+net|n|3|그물|그물
+deceit|n|5|속임, 궤사|궤사

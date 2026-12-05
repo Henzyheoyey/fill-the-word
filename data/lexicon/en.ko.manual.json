@@ -1,0 +1,27 @@
+{
+  "target": "en",
+  "native": "ko",
+  "entries": {
+    "beginning": { "pos": "noun", "meaning": "태초, 시작, 처음", "match": ["태초"] },
+    "word": { "pos": "noun", "meaning": "말씀 (그리스어 ‘로고스’)", "match": ["말씀"] },
+    "god": { "pos": "noun", "meaning": "하나님", "match": ["하나님"] },
+    "things": { "pos": "noun", "meaning": "것들, 사물 · all things = 만물", "match": ["만물"] },
+    "through": { "pos": "preposition", "meaning": "~을 통하여, ~로 말미암아", "match": ["말미암아"] },
+    "without": { "pos": "preposition", "meaning": "~없이", "match": ["없이는"] },
+    "nothing": { "pos": "pronoun", "meaning": "아무것도 (~않다), 하나도 없음", "match": ["하나도"] },
+    "life": { "pos": "noun", "meaning": "생명, 삶", "match": ["생명"] },
+    "light": { "pos": "noun", "meaning": "빛", "match": ["빛"] },
+    "shines": { "pos": "verb", "meaning": "비추다, 빛나다 (shine의 3인칭 단수 현재형)", "match": ["비취되"] },
+    "darkness": { "pos": "noun", "meaning": "어둠, 어두움", "match": ["어두움"] },
+    "sent": { "pos": "verb", "meaning": "보내다 (send의 과거분사)", "match": ["보내심"] },
+    "witness": { "pos": "noun", "meaning": "증인, 증거", "match": ["증거하러"] },
+    "testify": { "pos": "verb", "meaning": "증언하다, 증거하다", "match": ["증거"] },
+    "believe": { "pos": "verb", "meaning": "믿다", "match": ["믿게"] },
+    "true": { "pos": "adjective", "meaning": "참된, 진실한", "match": ["참"] },
+    "enlightens": { "pos": "verb", "meaning": "비추다, 깨우치다 (enlighten의 3인칭 단수 현재형)", "match": ["비취는"] },
+    "everyone": { "pos": "pronoun", "meaning": "모든 사람, 각 사람", "match": ["각 사람"] },
+    "world": { "pos": "noun", "meaning": "세상, 세계", "match": ["세상"] },
+    "made": { "pos": "verb", "meaning": "만들다, 짓다 (make의 과거분사)", "match": ["지은바"] },
+    "recognize": { "pos": "verb", "meaning": "알아보다, 알아차리다", "match": ["알지"] }
+  }
+}
